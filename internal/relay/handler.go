@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	"github.com/majorcontext/keep/internal/relay/mcp"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/audit"
+	"majorcontext.com/keep/internal/relay/mcp"
 )
 
 // RelayHandler bridges MCP tool calls to Keep policy evaluation.

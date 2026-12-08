@@ -17,7 +17,7 @@ Use this when you want gateway-level decompose-evaluate-reassemble logic embedde
 ## Install
 
 ```bash
-go get github.com/majorcontext/keep
+go get majorcontext.com/keep
 ```
 
 The `llm`, `llm/anthropic`, and `sse` packages are all part of the Keep module.
@@ -42,8 +42,8 @@ Each function takes a `Codec` that handles the provider-specific format. For Ant
 
 ```go
 import (
-    "github.com/majorcontext/keep/llm"
-    "github.com/majorcontext/keep/llm/anthropic"
+    "majorcontext.com/keep/llm"
+    "majorcontext.com/keep/llm/anthropic"
 )
 
 codec := anthropic.NewCodec()
@@ -123,7 +123,7 @@ Use `sse.NewReader` to parse events from the upstream response body:
 ```go
 import (
     "io"
-    "github.com/majorcontext/keep/sse"
+    "majorcontext.com/keep/sse"
 )
 
 reader := sse.NewReader(resp.Body)
@@ -252,9 +252,9 @@ import (
     "log"
     "net/http"
 
-    "github.com/majorcontext/keep"
-    "github.com/majorcontext/keep/llm"
-    "github.com/majorcontext/keep/llm/anthropic"
+    "majorcontext.com/keep"
+    "majorcontext.com/keep/llm"
+    "majorcontext.com/keep/llm/anthropic"
 )
 
 func main() {

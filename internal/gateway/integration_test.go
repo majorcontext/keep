@@ -11,11 +11,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	"github.com/majorcontext/keep/internal/gateway"
-	gwconfig "github.com/majorcontext/keep/internal/gateway/config"
-	"github.com/majorcontext/keep/llm/anthropic"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/audit"
+	"majorcontext.com/keep/internal/gateway"
+	gwconfig "majorcontext.com/keep/internal/gateway/config"
+	"majorcontext.com/keep/llm/anthropic"
 )
 
 // newE2EEngine loads the test-gateway rules and returns a ready engine.

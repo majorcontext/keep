@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
+	keepcel "majorcontext.com/keep/internal/cel"
 )
 
 // --- Unit tests for temporal helper functions ---

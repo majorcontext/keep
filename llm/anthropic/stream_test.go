@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/majorcontext/keep/sse"
+	"majorcontext.com/keep/sse"
 )
 
 func TestReassembleFromEvents_TextOnly(t *testing.T) {

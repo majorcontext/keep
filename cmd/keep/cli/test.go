@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/judge"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/config"
+	"majorcontext.com/keep/judge"
 	"github.com/spf13/cobra"
 )
 

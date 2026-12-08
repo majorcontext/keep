@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
 )
 
 // makeMCPReadOnlyEvaluator builds an evaluator with a single rule that denies

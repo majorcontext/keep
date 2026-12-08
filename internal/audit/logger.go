@@ -8,7 +8,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/majorcontext/keep/internal/engine"
+	"majorcontext.com/keep/internal/engine"
 )
 
 // Logger writes audit entries as JSON Lines to a writer.

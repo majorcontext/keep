@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/majorcontext/keep/judge"
+	"majorcontext.com/keep/judge"
 )
 
 func TestDecisionConstants(t *testing.T) {

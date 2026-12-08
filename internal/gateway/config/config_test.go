@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/majorcontext/keep/llm"
+	"majorcontext.com/keep/llm"
 )
 
 func TestLoad_Valid(t *testing.T) {

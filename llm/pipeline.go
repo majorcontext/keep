@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/sse"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/sse"
 )
 
 // EvaluateRequest decomposes a provider-specific request body into policy

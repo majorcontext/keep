@@ -9,13 +9,13 @@ import (
 	"sync"
 	"time"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/internal/engine"
-	"github.com/majorcontext/keep/internal/rate"
-	"github.com/majorcontext/keep/internal/redact"
-	"github.com/majorcontext/keep/internal/secrets"
-	"github.com/majorcontext/keep/judge"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
+	"majorcontext.com/keep/internal/engine"
+	"majorcontext.com/keep/internal/rate"
+	"majorcontext.com/keep/internal/redact"
+	"majorcontext.com/keep/internal/secrets"
+	"majorcontext.com/keep/judge"
 )
 
 // Type aliases re-exported from internal packages.

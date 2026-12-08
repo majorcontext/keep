@@ -3,8 +3,8 @@ package redact_test
 import (
 	"testing"
 
-	"github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/internal/redact"
+	"majorcontext.com/keep/internal/config"
+	"majorcontext.com/keep/internal/redact"
 )
 
 // helper: compile patterns or fail

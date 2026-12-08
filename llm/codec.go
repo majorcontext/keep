@@ -10,8 +10,8 @@
 package llm
 
 import (
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/sse"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/sse"
 )
 
 // DecomposeConfig controls which message components are decomposed into

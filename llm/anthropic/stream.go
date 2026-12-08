@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/majorcontext/keep/sse"
+	"majorcontext.com/keep/sse"
 )
 
 // reassembleFromEvents builds a MessagesResponse from a sequence of Anthropic

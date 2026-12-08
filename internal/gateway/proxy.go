@@ -14,12 +14,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	gwconfig "github.com/majorcontext/keep/internal/gateway/config"
-	"github.com/majorcontext/keep/llm"
-	"github.com/majorcontext/keep/llm/anthropic"
-	"github.com/majorcontext/keep/sse"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/audit"
+	gwconfig "majorcontext.com/keep/internal/gateway/config"
+	"majorcontext.com/keep/llm"
+	"majorcontext.com/keep/llm/anthropic"
+	"majorcontext.com/keep/sse"
 )
 
 // maxRequestBodySize is the maximum size of a request body we will read (4 MB).

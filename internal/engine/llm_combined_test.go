@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/internal/secrets"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
+	"majorcontext.com/keep/internal/secrets"
 )
 
 // makeLLMCombinedEvaluator builds an evaluator with both secret redaction

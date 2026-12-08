@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/majorcontext/keep"
+	"majorcontext.com/keep"
 	"github.com/spf13/cobra"
 )
 

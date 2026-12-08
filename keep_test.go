@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/majorcontext/keep"
+	"majorcontext.com/keep"
 )
 
 // ruleYAML is a helper for tests that need a temp rule file.

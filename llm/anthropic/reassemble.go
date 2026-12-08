@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"strings"
 
-	keep "github.com/majorcontext/keep"
+	keep "majorcontext.com/keep"
 )
 
 // blockResult pairs a decomposed call's block index with its evaluation result.

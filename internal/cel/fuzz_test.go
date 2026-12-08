@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
+	keepcel "majorcontext.com/keep/internal/cel"
 )
 
 func FuzzCompile(f *testing.F) {

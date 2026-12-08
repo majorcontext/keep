@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/majorcontext/keep"
+	"majorcontext.com/keep"
 )
 
 func FuzzValidateRuleBytes(f *testing.F) {

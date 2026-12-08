@@ -1,4 +1,4 @@
-module github.com/majorcontext/keep
+module majorcontext.com/keep
 
 go 1.25
 

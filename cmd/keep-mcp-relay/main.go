@@ -11,14 +11,14 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	"github.com/majorcontext/keep/internal/relay"
-	relayconfig "github.com/majorcontext/keep/internal/relay/config"
-	"github.com/majorcontext/keep/internal/relay/mcp"
-	"github.com/majorcontext/keep/judge"
-	anthropicjudge "github.com/majorcontext/keep/judge/anthropic"
-	openaijudge "github.com/majorcontext/keep/judge/openai"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/audit"
+	"majorcontext.com/keep/internal/relay"
+	relayconfig "majorcontext.com/keep/internal/relay/config"
+	"majorcontext.com/keep/internal/relay/mcp"
+	"majorcontext.com/keep/judge"
+	anthropicjudge "majorcontext.com/keep/judge/anthropic"
+	openaijudge "majorcontext.com/keep/judge/openai"
 )
 
 func main() {

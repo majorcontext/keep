@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/majorcontext/keep/judge"
+	"majorcontext.com/keep/judge"
 )
 
 const defaultBaseURL = "https://api.openai.com"

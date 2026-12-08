@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	keep "github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/llm"
+	keep "majorcontext.com/keep"
+	"majorcontext.com/keep/llm"
 )
 
 // blockPosition identifies a content block within a request.

@@ -21,7 +21,7 @@ func TestMain(m *testing.M) {
 	defer os.RemoveAll(tmp)
 
 	binaryPath = filepath.Join(tmp, "keep")
-	cmd := exec.Command("go", "build", "-o", binaryPath, "github.com/majorcontext/keep/cmd/keep")
+	cmd := exec.Command("go", "build", "-o", binaryPath, "majorcontext.com/keep/cmd/keep")
 	if out, err := cmd.CombinedOutput(); err != nil {
 		panic(string(out))
 	}

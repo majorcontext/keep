@@ -18,7 +18,7 @@ build: ## Build the project
 	go build ./...
 
 build-cli: ## Build the keep CLI binary
-	go build -ldflags "-s -w -X github.com/majorcontext/keep/cmd/keep/cli.version=dev -X github.com/majorcontext/keep/cmd/keep/cli.commit=$$(git rev-parse --short HEAD) -X github.com/majorcontext/keep/cmd/keep/cli.date=$$(date -u +%Y-%m-%dT%H:%M:%SZ)" -o keep ./cmd/keep
+	go build -ldflags "-s -w -X majorcontext.com/keep/cmd/keep/cli.version=dev -X majorcontext.com/keep/cmd/keep/cli.commit=$$(git rev-parse --short HEAD) -X majorcontext.com/keep/cmd/keep/cli.date=$$(date -u +%Y-%m-%dT%H:%M:%SZ)" -o keep ./cmd/keep
 
 build-relay: ## Build the keep-mcp-relay binary
 	go build -ldflags "-s -w" -o keep-mcp-relay ./cmd/keep-mcp-relay

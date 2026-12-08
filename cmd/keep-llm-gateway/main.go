@@ -12,13 +12,13 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	"github.com/majorcontext/keep/internal/gateway"
-	gwconfig "github.com/majorcontext/keep/internal/gateway/config"
-	"github.com/majorcontext/keep/judge"
-	anthropicjudge "github.com/majorcontext/keep/judge/anthropic"
-	openaijudge "github.com/majorcontext/keep/judge/openai"
+	"majorcontext.com/keep"
+	"majorcontext.com/keep/internal/audit"
+	"majorcontext.com/keep/internal/gateway"
+	gwconfig "majorcontext.com/keep/internal/gateway/config"
+	"majorcontext.com/keep/judge"
+	anthropicjudge "majorcontext.com/keep/judge/anthropic"
+	openaijudge "majorcontext.com/keep/judge/openai"
 )
 
 func main() {

@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
 )
 
 // makeEvaluatorWithMode creates an evaluator with explicit mode and onError settings.

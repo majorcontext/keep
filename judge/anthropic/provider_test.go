@@ -7,8 +7,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/majorcontext/keep/judge"
-	anthropicjudge "github.com/majorcontext/keep/judge/anthropic"
+	"majorcontext.com/keep/judge"
+	anthropicjudge "majorcontext.com/keep/judge/anthropic"
 )
 
 func TestProviderJudgeDeny(t *testing.T) {

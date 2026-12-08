@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/majorcontext/keep/internal/engine"
+	"majorcontext.com/keep/internal/engine"
 )
 
 func TestJSONLogger_Write(t *testing.T) {

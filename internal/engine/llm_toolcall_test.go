@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
 )
 
 // makeLLMToolCallEvaluator builds an evaluator with network and destructive

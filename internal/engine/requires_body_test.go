@@ -3,8 +3,8 @@ package engine
 import (
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
+	keepcel "majorcontext.com/keep/internal/cel"
+	"majorcontext.com/keep/internal/config"
 )
 
 func TestEvaluator_RequiresBody(t *testing.T) {
