@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-08
+
+### Deprecated
+
+- The module path `github.com/majorcontext/keep` is deprecated. Later releases use `go.majorcontext.com/keep`; update your imports and `go get go.majorcontext.com/keep`.
+
 ## [0.7.0] - 2026-11-02
 
 ### Added
