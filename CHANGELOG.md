@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-08
+
+### Changed
+
+- **Breaking:** the module path is `go.majorcontext.com/keep`. Replace `github.com/majorcontext/keep` with `go.majorcontext.com/keep` in your imports and `go.mod`. Releases under the old path end at v0.7.1.
+
 ## [0.7.1] - 2026-12-08
 
 ### Deprecated
