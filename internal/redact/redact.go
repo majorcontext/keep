@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/majorcontext/keep/internal/config"
+	"go.majorcontext.com/keep/internal/config"
 )
 
 // Mutation describes a single field change.

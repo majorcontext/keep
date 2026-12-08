@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	keep "github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/llm"
+	keep "go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/llm"
 )
 
 func TestCodec_DecomposeRequest(t *testing.T) {

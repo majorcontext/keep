@@ -3,7 +3,7 @@ package anthropic
 import (
 	"testing"
 
-	keep "github.com/majorcontext/keep"
+	keep "go.majorcontext.com/keep"
 )
 
 // --- reassembleRequest tests ---

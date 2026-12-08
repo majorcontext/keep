@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/sse"
+	"go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/sse"
 )
 
 // mockCodec is a test double that returns predetermined calls.

@@ -3,7 +3,7 @@
 Policy engine for AI agent tool calls: define declarative rules that deny, redact, or log API calls before they reach upstream services.
 
 [![CI](https://github.com/majorcontext/keep/actions/workflows/ci.yml/badge.svg)](https://github.com/majorcontext/keep/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/majorcontext/keep.svg)](https://pkg.go.dev/github.com/majorcontext/keep)
+[![Go Reference](https://pkg.go.dev/badge/go.majorcontext.com/keep.svg)](https://pkg.go.dev/go.majorcontext.com/keep)
 [![Release](https://img.shields.io/github/v/release/majorcontext/keep)](https://github.com/majorcontext/keep/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -32,9 +32,9 @@ This installs three binaries:
 ### From source
 
 ```bash
-go install github.com/majorcontext/keep/cmd/keep@latest
-go install github.com/majorcontext/keep/cmd/keep-mcp-relay@latest
-go install github.com/majorcontext/keep/cmd/keep-llm-gateway@latest
+go install go.majorcontext.com/keep/cmd/keep@latest
+go install go.majorcontext.com/keep/cmd/keep-mcp-relay@latest
+go install go.majorcontext.com/keep/cmd/keep-llm-gateway@latest
 ```
 
 **Requirements:** Go 1.25+.

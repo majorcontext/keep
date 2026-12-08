@@ -1,5 +1,4 @@
-// Deprecated: use go.majorcontext.com/keep instead.
-module github.com/majorcontext/keep
+module go.majorcontext.com/keep
 
 go 1.25
 

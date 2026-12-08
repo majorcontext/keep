@@ -15,7 +15,7 @@ This guide walks through embedding Keep's policy engine in a Go application. By 
 ## Install
 
 ```bash
-go get github.com/majorcontext/keep
+go get go.majorcontext.com/keep
 ```
 
 ## Load rules
@@ -206,8 +206,8 @@ To use rules with `action: judge`, register a judge function when loading the en
 
 ```go
 import (
-    "github.com/majorcontext/keep/judge"
-    anthropicjudge "github.com/majorcontext/keep/judge/anthropic"
+    "go.majorcontext.com/keep/judge"
+    anthropicjudge "go.majorcontext.com/keep/judge/anthropic"
 )
 
 provider := anthropicjudge.New(os.Getenv("ANTHROPIC_API_KEY"))
@@ -234,7 +234,7 @@ import (
     "log"
     "net/http"
 
-    "github.com/majorcontext/keep"
+    "go.majorcontext.com/keep"
 )
 
 func main() {

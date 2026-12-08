@@ -20,9 +20,9 @@ Keep requires [Go](https://go.dev/dl/) 1.25 or later.
 ## Install with `go install`
 
 ```bash
-$ go install github.com/majorcontext/keep/cmd/keep@latest
-$ go install github.com/majorcontext/keep/cmd/keep-mcp-relay@latest
-$ go install github.com/majorcontext/keep/cmd/keep-llm-gateway@latest
+$ go install go.majorcontext.com/keep/cmd/keep@latest
+$ go install go.majorcontext.com/keep/cmd/keep-mcp-relay@latest
+$ go install go.majorcontext.com/keep/cmd/keep-llm-gateway@latest
 ```
 
 This places binaries in your `$GOBIN` directory (defaults to `$HOME/go/bin`). Ensure it is in your `PATH`.

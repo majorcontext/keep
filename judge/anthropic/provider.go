@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/majorcontext/keep/judge"
+	"go.majorcontext.com/keep/judge"
 )
 
 const defaultBaseURL = "https://api.anthropic.com"

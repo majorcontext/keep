@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep/internal/rate"
+	"go.majorcontext.com/keep/internal/rate"
 )
 
 // parseWindow parses a window string like "1h", "30s", "5m" into a duration.

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/majorcontext/keep"
 	"github.com/spf13/cobra"
+	"go.majorcontext.com/keep"
 )
 
 var validateCmd = &cobra.Command{

@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/majorcontext/keep/judge"
+	"go.majorcontext.com/keep/judge"
 )
 
 // countingProvider tracks how many times Judge is called.

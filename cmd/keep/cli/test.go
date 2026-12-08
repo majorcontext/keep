@@ -7,10 +7,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/judge"
 	"github.com/spf13/cobra"
+	"go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/internal/config"
+	"go.majorcontext.com/keep/judge"
 )
 
 var testCmd = &cobra.Command{
