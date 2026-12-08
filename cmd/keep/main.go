@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/majorcontext/keep/cmd/keep/cli"
+	"go.majorcontext.com/keep/cmd/keep/cli"
 )
 
 func main() {

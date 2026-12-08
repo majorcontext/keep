@@ -6,8 +6,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	keepconfig "github.com/majorcontext/keep/internal/config"
-	"github.com/majorcontext/keep/llm"
+	keepconfig "go.majorcontext.com/keep/internal/config"
+	"go.majorcontext.com/keep/llm"
 )
 
 // JudgeConfig holds configuration for the LLM-as-judge provider.

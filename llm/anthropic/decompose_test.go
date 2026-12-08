@@ -3,7 +3,7 @@ package anthropic
 import (
 	"testing"
 
-	"github.com/majorcontext/keep/llm"
+	"go.majorcontext.com/keep/llm"
 )
 
 func boolPtr(b bool) *bool { return &b }

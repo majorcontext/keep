@@ -10,10 +10,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/internal/audit"
-	relayconfig "github.com/majorcontext/keep/internal/relay/config"
-	"github.com/majorcontext/keep/internal/relay/mcp"
+	"go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/internal/audit"
+	relayconfig "go.majorcontext.com/keep/internal/relay/config"
+	"go.majorcontext.com/keep/internal/relay/mcp"
 )
 
 // mockUpstreamWithEcho starts a mock MCP server that echoes tool call args back

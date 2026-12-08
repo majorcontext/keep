@@ -3,7 +3,7 @@ package cel_test
 import (
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
+	keepcel "go.majorcontext.com/keep/internal/cel"
 )
 
 // helpers

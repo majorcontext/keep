@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	relayconfig "github.com/majorcontext/keep/internal/relay/config"
-	"github.com/majorcontext/keep/internal/relay/mcp"
+	relayconfig "go.majorcontext.com/keep/internal/relay/config"
+	"go.majorcontext.com/keep/internal/relay/mcp"
 )
 
 // ToolRoute maps a tool to its upstream client and scope.

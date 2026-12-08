@@ -14,9 +14,9 @@ builds:
       - CGO_ENABLED=0
     ldflags:
       - -s -w
-      - -X github.com/majorcontext/keep/cmd/keep/cli.version={{.Version}}
-      - -X github.com/majorcontext/keep/cmd/keep/cli.commit={{.ShortCommit}}
-      - -X github.com/majorcontext/keep/cmd/keep/cli.date={{.Date}}
+      - -X go.majorcontext.com/keep/cmd/keep/cli.version={{.Version}}
+      - -X go.majorcontext.com/keep/cmd/keep/cli.commit={{.ShortCommit}}
+      - -X go.majorcontext.com/keep/cmd/keep/cli.date={{.Date}}
     goos:
       - linux
       - darwin

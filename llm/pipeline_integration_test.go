@@ -5,10 +5,10 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/llm"
-	"github.com/majorcontext/keep/llm/anthropic"
-	"github.com/majorcontext/keep/sse"
+	"go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/llm"
+	"go.majorcontext.com/keep/llm/anthropic"
+	"go.majorcontext.com/keep/sse"
 )
 
 func TestPipeline_Anthropic_DenyToolUse(t *testing.T) {

@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/majorcontext/keep"
+	"go.majorcontext.com/keep"
 )
 
 func BenchmarkEvaluate_Allow(b *testing.B) {

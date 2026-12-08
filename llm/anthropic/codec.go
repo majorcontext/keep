@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	keep "github.com/majorcontext/keep"
-	"github.com/majorcontext/keep/llm"
-	"github.com/majorcontext/keep/sse"
+	keep "go.majorcontext.com/keep"
+	"go.majorcontext.com/keep/llm"
+	"go.majorcontext.com/keep/sse"
 )
 
 // Codec implements [llm.Codec] for the Anthropic Messages API.

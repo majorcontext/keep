@@ -3,8 +3,8 @@ package cel_test
 import (
 	"testing"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/secrets"
+	keepcel "go.majorcontext.com/keep/internal/cel"
+	"go.majorcontext.com/keep/internal/secrets"
 )
 
 // --- Unit tests for content helper functions ---

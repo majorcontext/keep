@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/majorcontext/keep/internal/engine"
+	"go.majorcontext.com/keep/internal/engine"
 )
 
 // SafeEvaluate wraps Engine.Evaluate with panic recovery so the host process

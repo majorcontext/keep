@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	keepcel "github.com/majorcontext/keep/internal/cel"
-	"github.com/majorcontext/keep/internal/config"
+	keepcel "go.majorcontext.com/keep/internal/cel"
+	"go.majorcontext.com/keep/internal/config"
 )
 
 // benchEvaluator creates an Evaluator for benchmarks. It uses testing.B.Fatal

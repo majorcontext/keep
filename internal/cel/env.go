@@ -12,8 +12,8 @@ import (
 	"github.com/google/cel-go/common/types"
 	"github.com/google/cel-go/common/types/ref"
 	"github.com/google/cel-go/common/types/traits"
-	"github.com/majorcontext/keep/internal/rate"
-	"github.com/majorcontext/keep/internal/secrets"
+	"go.majorcontext.com/keep/internal/rate"
+	"go.majorcontext.com/keep/internal/secrets"
 )
 
 // Env is Keep's configured CEL environment with custom functions.
