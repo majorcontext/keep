@@ -101,7 +101,10 @@ brews:
     repository:
       owner: majorcontext
       name: homebrew-tap
-      token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
+      git:
+        url: "git@github.com:majorcontext/homebrew-tap.git"
+        private_key: "{{ .Env.HOMEBREW_TAP_SSH_DIR }}/key"
+        ssh_command: 'ssh -i "{{ .KeyPath }}" -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="{{ .Env.HOMEBREW_TAP_SSH_DIR }}/known_hosts" -F /dev/null'
     directory: Formula
     commit_author:
       name: keep-bot
@@ -122,5 +125,6 @@ release:
     owner: majorcontext
     name: keep
   prerelease: auto
+  replace_existing_artifacts: true
   footer: |
     **Full Changelog**: https://github.com/majorcontext/keep/compare/{{ .PreviousTag }}...{{ .Tag }}
