@@ -81,10 +81,10 @@ func BenchmarkEvaluate_ManyRules(b *testing.B) {
 	sb.WriteString("mode: enforce\n")
 	sb.WriteString("rules:\n")
 	for i := 0; i < 50; i++ {
-		sb.WriteString(fmt.Sprintf("  - name: deny-op-%d\n", i))
-		sb.WriteString(fmt.Sprintf("    match:\n      operation: \"op_%d\"\n", i))
+		fmt.Fprintf(&sb, "  - name: deny-op-%d\n", i)
+		fmt.Fprintf(&sb, "    match:\n      operation: \"op_%d\"\n", i)
 		sb.WriteString("    action: deny\n")
-		sb.WriteString(fmt.Sprintf("    message: \"operation op_%d is not permitted.\"\n", i))
+		fmt.Fprintf(&sb, "    message: \"operation op_%d is not permitted.\"\n", i)
 	}
 
 	if err := os.WriteFile(filepath.Join(dir, "bench.yaml"), []byte(sb.String()), 0o644); err != nil {
