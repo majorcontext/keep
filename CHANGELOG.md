@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Build CI and release binaries with Go 1.27.5, which fixes known standard library vulnerabilities. The minimum Go version for importers stays 1.25.0.
+- Update `github.com/andybalholm/brotli` to v1.2.7 (GO-2026-6888) and `golang.org/x/text` to v0.39.0 (GO-2026-5970).
+
 ## [0.8.0] - 2026-12-08
 
 ### Changed
